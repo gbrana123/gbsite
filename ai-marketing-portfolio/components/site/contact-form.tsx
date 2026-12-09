@@ -37,6 +37,7 @@ export function ContactForm() {
       }
 
       form.reset();
+      sessionStorage.setItem("grownep-form-submitted", "1");
       window.location.assign("/thank-you");
     } catch (submissionError) {
       const timedOut = submissionError instanceof DOMException && submissionError.name === "AbortError";

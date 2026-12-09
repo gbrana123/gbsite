@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { CheckCircle2 } from "lucide-react";
 import { Footer } from "@/components/site/footer";
+import { ThankYouGuard } from "@/components/site/thank-you-guard";
 
 export const metadata: Metadata = {
   title: "Congratulations — Consultation Request Sent",
@@ -10,7 +11,7 @@ export const metadata: Metadata = {
 
 export default function ThankYouPage() {
   return (
-    <main id="main-content">
+    <ThankYouGuard><main id="main-content">
       <section className="bg-[#0b1f2a] text-white">
         <div className="site-shell grid min-h-[calc(100svh-5rem)] place-items-center py-20">
           <div className="w-full max-w-2xl rounded-[2rem] border border-white/15 bg-white/[.06] p-8 text-center shadow-2xl backdrop-blur-sm sm:p-12">
@@ -28,6 +29,6 @@ export default function ThankYouPage() {
         </div>
       </section>
       <Footer />
-    </main>
+    </main></ThankYouGuard>
   );
 }
