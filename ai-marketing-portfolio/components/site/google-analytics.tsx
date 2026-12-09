@@ -32,13 +32,14 @@ export function GoogleAnalytics() {
     window.gtag = window.gtag || function (...args: unknown[]) { window.dataLayer?.push(args); };
     if (!document.getElementById("grownep-ga4")) {
       window.gtag("js", new Date());
-      window.gtag("config", measurementId, { send_page_view: false });
       const script = document.createElement("script");
       script.id = "grownep-ga4";
       script.async = true;
       script.src = `https://www.googletagmanager.com/gtag/js?id=${measurementId}`;
       document.head.appendChild(script);
     }
+    window.gtag("consent", "update", { analytics_storage: "granted" });
+    window.gtag("config", measurementId, { send_page_view: false });
     window.gtag("event", "page_view", {
       page_title: document.title,
       page_location: window.location.href,
