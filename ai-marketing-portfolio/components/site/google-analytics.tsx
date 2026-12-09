@@ -28,7 +28,6 @@ export function GoogleAnalytics() {
   }, []);
 
   useEffect(() => {
-    if (consent !== "granted") return;
     window.dataLayer = window.dataLayer || [];
     window.gtag = window.gtag || function (...args: unknown[]) { window.dataLayer?.push(args); };
     if (!document.getElementById("grownep-gtm")) {
@@ -46,7 +45,16 @@ export function GoogleAnalytics() {
       script.src = `https://www.googletagmanager.com/gtag/js?id=${measurementId}`;
       document.head.appendChild(script);
     }
-    window.gtag("consent", "update", { analytics_storage: "granted" });
+    window.gtag("consent", "default", {
+      analytics_storage: consent === "granted" ? "granted" : "denied",
+      ad_storage: "denied",
+      ad_user_data: "denied",
+      ad_personalization: "denied",
+      wait_for_update: 500,
+    });
+    if (consent === "granted") {
+      window.gtag("consent", "update", { analytics_storage: "granted" });
+    }
     window.gtag("config", measurementId, { send_page_view: false });
     window.gtag("event", "page_view", {
       page_title: document.title,
