@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 
 const measurementId = "G-W268P0N3E9";
+const tagManagerId = "GTM-NMND4GH7";
 const consentKey = "grownep-analytics-consent";
 
 declare global {
@@ -30,6 +31,13 @@ export function GoogleAnalytics() {
     if (consent !== "granted") return;
     window.dataLayer = window.dataLayer || [];
     window.gtag = window.gtag || function (...args: unknown[]) { window.dataLayer?.push(args); };
+    if (!document.getElementById("grownep-gtm")) {
+      const tagManager = document.createElement("script");
+      tagManager.id = "grownep-gtm";
+      tagManager.async = true;
+      tagManager.src = `https://www.googletagmanager.com/gtm.js?id=${tagManagerId}`;
+      document.head.appendChild(tagManager);
+    }
     if (!document.getElementById("grownep-ga4")) {
       window.gtag("js", new Date());
       const script = document.createElement("script");
