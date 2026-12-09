@@ -30,21 +30,6 @@ export function GoogleAnalytics() {
   useEffect(() => {
     window.dataLayer = window.dataLayer || [];
     window.gtag = window.gtag || function (...args: unknown[]) { window.dataLayer?.push(args); };
-    if (!document.getElementById("grownep-gtm")) {
-      const tagManager = document.createElement("script");
-      tagManager.id = "grownep-gtm";
-      tagManager.async = true;
-      tagManager.src = `https://www.googletagmanager.com/gtm.js?id=${tagManagerId}`;
-      document.head.appendChild(tagManager);
-    }
-    if (!document.getElementById("grownep-ga4")) {
-      window.gtag("js", new Date());
-      const script = document.createElement("script");
-      script.id = "grownep-ga4";
-      script.async = true;
-      script.src = `https://www.googletagmanager.com/gtag/js?id=${measurementId}`;
-      document.head.appendChild(script);
-    }
     window.gtag("consent", "default", {
       analytics_storage: consent === "granted" ? "granted" : "denied",
       ad_storage: "denied",
