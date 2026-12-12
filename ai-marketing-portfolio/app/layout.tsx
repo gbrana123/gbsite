@@ -6,10 +6,10 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://grownep-ai-marketing.bradleyjackson1.chatgpt.site"),
-  title: { default: "GrowNep | AI Marketing Expert", template: "%s | GrowNep" },
-  description: "AI-powered digital marketing for small and medium businesses that want to attract the right customers, generate more leads, and grow with a clear, practical strategy.",
+  title: { default: "Digital Marketing Expert in Nepal | Digital GB", template: "%s | Digital GB" },
+  description: "Digital marketing expert in Nepal helping small and medium businesses use AI to grow sales, attract customers, and increase revenue across Nepal and worldwide.",
   alternates: { canonical: "/" },
-  openGraph: { title: "GrowNep | AI Marketing Expert", description: "Attract the right customers, generate more leads, and grow with a clear, practical AI-powered digital marketing strategy.", type: "website", url: "/" },
+  openGraph: { title: "Digital Marketing Expert in Nepal | Digital GB", description: "Digital marketing expert in Nepal helping small and medium businesses use AI to grow sales, attract customers, and increase revenue across Nepal and worldwide.", type: "website", url: "/" },
   icons: { icon: "/grownep-logo.png", shortcut: "/grownep-logo.png" },
 };
 
