@@ -5,7 +5,7 @@ import { GoogleAnalytics } from "@/components/site/google-analytics";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://grownep-ai-marketing.bradleyjackson1.chatgpt.site"),
+  metadataBase: new URL("https://grownep.com"),
   title: { default: "Digital Marketing Expert in Nepal | Digital GB", template: "%s | Digital GB" },
   description: "Digital marketing expert in Nepal helping small and medium businesses use AI to grow sales, attract customers, and increase revenue across Nepal and worldwide.",
   alternates: { canonical: "/" },
