@@ -60,6 +60,11 @@ a, button, input, textarea, select { outline-offset: 4px; }
 .section-pad { padding-block: clamp(4.5rem, 8vw, 8rem); }
 .text-\[\#0b7c78\] { color: #075e5b !important; }
 .text-\[\#f07c47\] { color: #b64c20 !important; }
+.mobile-menu-summary { list-style: none; }
+.mobile-menu-summary::-webkit-details-marker { display: none; }
+.mobile-menu-summary .menu-close { display: none; }
+details[open] .mobile-menu-summary .menu-open { display: none; }
+details[open] .mobile-menu-summary .menu-close { display: block; }
 .eyebrow { font-size: .78rem; font-weight: 750; letter-spacing: .14em; text-transform: uppercase; }
 .grid-texture { background-image: linear-gradient(rgb(11 31 42 / 7%) 1px, transparent 1px), linear-gradient(90deg, rgb(11 31 42 / 7%) 1px, transparent 1px); background-size: 28px 28px; mask-image: linear-gradient(to bottom, black, transparent 90%); }
 .reveal { animation: rise .7s both; }
