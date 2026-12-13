@@ -58,6 +58,7 @@ export default function Home() {
             alt="Portrait of the GrowNep AI marketing expert"
             fill
             priority
+            fetchPriority="high"
             sizes="100vw"
             className="object-cover object-[68%_center]"
           />
