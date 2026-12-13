@@ -54,7 +54,7 @@ export default function Home() {
       <section className="relative isolate overflow-hidden bg-[#0b1f2a] text-white">
         <div className="relative aspect-[16/10] w-full overflow-hidden border-b border-white/10 lg:hidden">
           <Image
-            src="/website-hero.png"
+            src="/website-hero.webp"
             alt="Portrait of the GrowNep AI marketing expert"
             fill
             priority
@@ -66,10 +66,9 @@ export default function Home() {
 
         <div className="absolute inset-y-[3%] right-0 -z-20 hidden w-[92%] lg:block">
           <Image
-            src="/website-hero.png"
+            src="/website-hero.webp"
             alt=""
             fill
-            priority
             sizes="100vw"
             className="object-contain object-right"
           />

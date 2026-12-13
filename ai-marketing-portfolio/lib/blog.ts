@@ -24,7 +24,7 @@ export const blogPosts: BlogPost[] = [
     description: "Discover how AI-powered digital marketing can help Nepali small and medium businesses attract customers, generate qualified leads, and grow sales.",
     publishedAt: "2026-12-12",
     author: "GB Rana",
-    featuredImage: "/website-hero.png",
+    featuredImage: "/website-hero.webp",
     imageAlt: "Digital marketing expert helping Nepalese businesses grow with AI-powered marketing",
     seoTitle: "AI Digital Marketing Agency in Nepal | GrowNep",
     seoDescription: "Learn how an AI digital marketing agency in Nepal can help small businesses attract customers, generate leads, and increase sales with a clear strategy.",
