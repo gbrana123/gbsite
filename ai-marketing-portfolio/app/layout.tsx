@@ -13,6 +13,6 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  const structuredData = { "@context": "https://schema.org", "@type": "ProfessionalService", name: "GrowNep — AI Marketing Expert", url: "https://grownep.com", description: "AI-powered digital marketing for small and medium businesses that want more qualified leads and a clear, practical growth strategy.", areaServed: "Across Nepal", telephone: "+9779806543361", email: "info@grownep.com" };
+  const structuredData = { "@context": "https://schema.org", "@type": "ProfessionalService", name: "GrowNep — AI Marketing Expert", url: "https://grownep.com", description: "AI-powered digital marketing for small and medium businesses that want more qualified leads and a clear, practical growth strategy.", areaServed: "Across Nepal", telephone: "+9779806543361", email: "service@grownep.com" };
   return <html lang="en"><body className="antialiased"><noscript><img height="1" width="1" style={{ display: "none" }} src="https://www.facebook.com/tr?id=1165406799292454&ev=PageView&noscript=1" alt="" /></noscript><a href="#main-content" className="fixed left-3 top-3 z-[100] -translate-y-24 rounded-md bg-white px-4 py-2 font-semibold text-primary transition focus:translate-y-0">Skip to content</a><Header />{children}<GoogleAnalytics /><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} /></body></html>;
 }
