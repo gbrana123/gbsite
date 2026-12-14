@@ -2,7 +2,6 @@
 
 import { useEffect } from "react";
 import { usePathname } from "next/navigation";
-import Script from "next/script";
 
 const measurementId = "G-W268P0N3E9";
 
@@ -17,6 +16,21 @@ export function GoogleAnalytics() {
   const pathname = usePathname();
 
   useEffect(() => {
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function (...args: unknown[]) { window.dataLayer?.push(args); };
+    window.gtag("js", new Date());
+    window.gtag("config", measurementId, { send_page_view: true });
+
+    if (!document.querySelector(`script[data-grownep-ga="${measurementId}"]`)) {
+      const script = document.createElement("script");
+      script.async = true;
+      script.dataset.grownepGa = measurementId;
+      script.src = `https://www.googletagmanager.com/gtag/js?id=${measurementId}`;
+      document.head.appendChild(script);
+    }
+  }, []);
+
+  useEffect(() => {
     if (typeof window.gtag === "function") {
       window.gtag("event", "page_view", {
         page_title: document.title,
@@ -25,10 +39,5 @@ export function GoogleAnalytics() {
     }
   }, [pathname]);
 
-  return (
-    <>
-      <Script id="google-analytics-src" src={`https://www.googletagmanager.com/gtag/js?id=${measurementId}`} strategy="afterInteractive" />
-      <Script id="google-analytics-init" strategy="afterInteractive">{`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=window.gtag||gtag;gtag('js',new Date());gtag('config','${measurementId}',{send_page_view:true});`}</Script>
-    </>
-  );
+  return null;
 }
