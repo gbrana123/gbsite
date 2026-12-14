@@ -39,5 +39,5 @@ export function GoogleAnalytics() {
     }
   }, [pathname]);
 
-  return null;
+  return <span aria-hidden="true" className="hidden" data-grownep-analytics="true" />;
 }
