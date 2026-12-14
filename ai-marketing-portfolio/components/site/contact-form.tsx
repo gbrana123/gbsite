@@ -8,7 +8,7 @@ import { Textarea } from "@/components/ui/textarea";
 
 const fieldClass = "min-h-12 rounded-xl bg-white px-4 text-base";
 const formEndpoint = "https://api.web3forms.com/submit";
-const web3FormsAccessKey = "154f3317-fff6-46b6-b975-89955bfe39b7";
+const web3FormsAccessKey = "f73993a3-751f-4aa9-8925-46d08f4af2da";
 
 export function ContactForm() {
   const [isSubmitting, setIsSubmitting] = useState(false);
